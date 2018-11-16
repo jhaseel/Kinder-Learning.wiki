@@ -6,7 +6,7 @@ Analizando la gran alza en cuanto a ventas basadas en subastas, se plantea un si
 Se creará la cuenta de la persona y en caso de ser vendedor, asociarlo a su página de **Facebook**.
 
 ## **Facebook** como medio de difusión.
-Cuando un vendedor registre un nuevo producto a subastar, automáticamente este será publicado tanto su página de **Facebook** como en nuestro sitio web.
+Cuando un vendedor registre un nuevo producto a subastar, automáticamente este será publicado tanto en su página de **Facebook** como en nuestro sitio web.
 También se contempla la posibilidad de publicar los productos en **Instagram**.
 
 ## **Facebook** como gestor de pujas.
@@ -24,6 +24,6 @@ El ganador de la puja será notificado por vía **Facebook**.
 
 ## Saldo para compras.
 Por motivos de seguridad, antes de realizar cualquier compra, se requiere tener saldo en la cuenta de la página web y así evitar pujas falsas.
-El usuario podrá recargar saldo a su cuenta por medio de **PayPal**.
-Cuando el usuario realice una puja se revisará que cuente con el saldo suficiente y se retendrá la cantidad.
-Al término de la venta del producto, si se ganó la puja, el saldo quedará retenido hasta confirmar la entrega del producto, en dado caso de no ganar la puja, el saldo se devolverá al usuario.
+* El usuario podrá recargar saldo a su cuenta por medio de **PayPal**.
+* Cuando el usuario realice una puja se revisará que cuente con el saldo suficiente y se retendrá la cantidad.
+* Al término de la venta del producto, si se ganó la puja, el saldo quedará retenido hasta confirmar la entrega del producto, en dado caso de no ganar la puja, el saldo se devolverá al usuario.
