@@ -1,4 +1,4 @@
-# Web de subastas apoyadas con marketing digital usando **Facebook**.
+# Web de subastas apoyadas de marketing digital usando **Facebook**.
 ## descripción
 Analizando la gran alza en cuanto a ventas basadas en subastas, se plantea un sitio web el cual controle de manera formal las ventas, apoyándose de plataformas digitales como lo son **Facebook** **twitter **e **Instagram**, de esta manera viralizar los productos y tener un mayor alcance de futuros compradores.
 
