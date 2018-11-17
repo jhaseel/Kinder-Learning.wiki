@@ -1,4 +1,4 @@
-* [inicio](https://github.com/jhaseel/subastas/wiki#web-de-subastas-apoyadas-de-marketing-digital-usando-facebook)
+* [planteamiento](https://github.com/jhaseel/subastas/wiki#web-de-subastas-apoyadas-de-marketing-digital-usando-facebook)
 * [registro de usuarios](https://github.com/jhaseel/subastas/wiki#facebook-como-registro-de-vendedores-y-usuarios)
 * [difusión de productos](https://github.com/jhaseel/subastas/wiki#facebook-como-medio-de-difusión)
 * [gestor de pujas](https://github.com/jhaseel/subastas/wiki#facebook-como-gestor-de-pujas)
