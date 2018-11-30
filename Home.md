@@ -41,7 +41,7 @@ En la página web
 
 Segunda etapa aplicación en IOS y diversos juegos enfocados a la realidad aumentada.
 
-## Justificación
+## Justificación.
 En México actualmente existe un rezago educacional, la encuesta PISA (Programme for International Student Assessment), que cada tres años lleva a cabo la OCED entre los países miembros, no dejó muy bien parada a la educación en México en su edición 2015 al quedar muy por debajo del promedio en ciencias, lectura y matemáticas.   
 Muchas razones existen para tal rezago entre ellos el vacío educativo que el sistema deja ya que en muchas de las  ocasiones no es inclusivo y deja de lado que no todas las personas aprende de la misma forma, así como también la poca capacitación que presentan los docentes para poder apoyar a sus estudiantes, de igual forma el gobierno es un gran culpable al no brindar herramientas que permitan reforzar los conocimientos de los alumnos, detectar fallas en su aprendizaje y brindarles una mejor opción para poder desarrollarse desde edades tempranas.
 La mayor problemática es que las deficiencias de los alumnos comienzan desde la educación preescolar ya que en esa etapa se comienza con el aprendizaje que se va reforzando con el paso del tiempo y de las etapas posteriores.
