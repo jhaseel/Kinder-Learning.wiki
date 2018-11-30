@@ -1,2 +1,2 @@
-* [Problemática](https://github.com/jhaseel/subastas/wiki#Problemática)
+* [Problemática](#Problemática)
 * [Descripción del proyecto](https://github.com/jhaseel/subastas/wiki#Descripción-del-proyecto)
