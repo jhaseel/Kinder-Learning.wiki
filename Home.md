@@ -7,7 +7,22 @@ La educación pre-escolar es fundamental en la formación escolar de los **peque
 
 Los medios tradicionales en ocasiones no son los más adecuados para el aprendizaje de los **pequeños**, ya que existen distintas formas de aprendizaje (visual, auditiva, kinestésica), en ocasiones el sistema de educación no logra integrar estas tres formas de aprendizaje provocando un rezago en los **pequeños** que se encuentran cursando la educación pre-escolar.
 
-## Descripción del proyecto.
+## Objetivo general.
+Desarrollar un sistema que permita reforzar los campos de comunicación y lenguaje así como razonamiento matemático de igual manera apoyar a los padres de familia y profesores para ayudar a un mejor desarrollo de los estudiantes.
+El sistema constaría en una primera etapa de una aplicación móvil para dispositivos Android y de una página web.
+
+## Objetivos específicos:
+- Fomentar la comprensión auditiva.
+- Fomentar la retención.
+- Reforzar y mejorar el pensamiento matemático.
+- Mejorar la transición pre-escolar -> primaria.
+- Diseñar una interfaz gráfica que sea amigable e intuitiva.
+- Abarcar diferentes formas de aprendizaje  en la aplicación.
+- Desarrollar una plataforma web  para padres y profesores.
+- Generar estadísticas con os avances que se tengan del alumno
+- Conocer la mejor forma de aprendizaje para cada alumno.
+
+## Descripción del sistema.
 
 Desarrollar un sistema que permita reforzar los campos de comunicación y lenguaje así como razonamiento matemático de igual manera apoyar a los padres de familia y profesores para ayudar a un mejor desarrollo de los estudiantes.
 El sistema constaría en una primera etapa de una aplicación móvil para dispositivos Android y de una página web.
@@ -26,4 +41,8 @@ En la página web
 
 Segunda etapa aplicación en IOS y diversos juegos enfocados a la realidad aumentada.
 
-
+## Justificación
+En México actualmente existe un rezago educacional, la encuesta PISA (Programme for International Student Assessment), que cada tres años lleva a cabo la OCED entre los países miembros, no dejó muy bien parada a la educación en México en su edición 2015 al quedar muy por debajo del promedio en ciencias, lectura y matemáticas.   
+Muchas razones existen para tal rezago entre ellos el vacío educativo que el sistema deja ya que en muchas de las  ocasiones no es inclusivo y deja de lado que no todas las personas aprende de la misma forma, así como también la poca capacitación que presentan los docentes para poder apoyar a sus estudiantes, de igual forma el gobierno es un gran culpable al no brindar herramientas que permitan reforzar los conocimientos de los alumnos, detectar fallas en su aprendizaje y brindarles una mejor opción para poder desarrollarse desde edades tempranas.
+La mayor problemática es que las deficiencias de los alumnos comienzan desde la educación preescolar ya que en esa etapa se comienza con el aprendizaje que se va reforzando con el paso del tiempo y de las etapas posteriores.
+Si desde la educación pre-escolar se fortalecen las áreas de lenguaje y comunicación así como razonamiento matemático darán una mayor oportunidad de éxito en las etapas posteriores.
