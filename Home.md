@@ -23,5 +23,7 @@ En la página web
 - Aparecerán los puntajes de cada juego o sección realizada por el niño para ver si requiere de apoyo o mayor atención a un área en específico.
 - Los profesores podrán encontrar ejercicios de apoyo que puedan realizar en clase con sus alumnos.
 - Acercar a profesores con padres de familia para mejorar el desarrollo de los niños.
+
 Segunda etapa aplicación en IOS y diversos juegos enfocados a la realidad aumentada.
+
 
