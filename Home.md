@@ -1,10 +1,10 @@
-# nombre largo
+## nombre largo
 * Software para reforzamiento de aprendizaje en los campos: pensamiento matemático, lenguaje y comunicación. 
 
-# nombre corto
+## nombre corto
 * Kinder Learning
 
-## Problemática.
+## Problemática
 
 La educación pre-escolar es fundamental en la formación escolar de los **pequeños** ya que desde ese momento se comienzan a adquirir habilidades cognitivas que beneficien su desarrollo, de igual manera se pueden detectar ciertas áreas que necesiten una mayor atención ya que los programas de educación actuales no pueden cubrir por completo las necesidades de los **pequeños**, o por carencias del propio sistema educativo aunado a que la tecnología es un factor de distracción para los **pequeños** ya que no la utilizan para mejorar su aprendizaje.
 
