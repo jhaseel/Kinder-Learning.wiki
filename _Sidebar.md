@@ -1,5 +1,5 @@
 * [nombre largo](#nombre-largo)
-* [nombre corto](#nombre_corto)
+* [nombre corto](#nombre-corto)
 * [Problemática](#Problemática)
 * [Justificación](#Justificación)
 * [objetivo general](#objetivo-general)
