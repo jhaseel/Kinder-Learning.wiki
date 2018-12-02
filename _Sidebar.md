@@ -1,5 +1,7 @@
+* [nombre largo](#nombre-largo)
+* [nombre corto](#nombre_corto)
 * [Problemática](#Problemática)
+* [Justificación](#Justificación)
 * [objetivo general](#objetivo-general)
 * [Objetivos específicos](#Objetivos-específicos)
 * [Descripción del sistema](#Descripción-del-sistema)
-* [Justificación](#Justificación)
