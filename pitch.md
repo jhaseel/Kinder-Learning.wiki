@@ -1,5 +1,8 @@
+ comenzamos con un cuestionamiento
 ¿Sabías que de acuerdo a la encuesta PISA realizada en el 2015 , no dejó muy bien parada a la educación en México al quedar muy por debajo del promedio en ciencias, lectura y matemáticas?.  
 
-¿quienes somos? somos un equipo de trabajo que ha realizado otros proyectos y se encuentra bien acoplado por lo que el modo de trabajo ya está definido y contamos con una basta experiencia en el desarrollo de software para mejorar la calidad de vida de las personas
-
+narramos problemática
 La educación pre-escolar es fundamental en la formación escolar de los pequeños ya que desde ese momento se comienzan a adquirir habilidades cognitivas que beneficien su desarrollo, de igual manera se pueden detectar ciertas áreas que necesiten una mayor atención ya que los programas de educación actuales no pueden cubrir por completo las necesidades de los pequeños, o por carencias del propio sistema educativo aunado a que la tecnología es un factor de distracción para los pequeños ya que no la utilizan para mejorar su aprendizaje.
+
+nos presentamos
+Bien nosotros somos servando esaú, alan jhassel, eliel y  somos un equipo de trabajo que tiene una experiencia en el desarrollo de software y se encuentra bien acoplado por lo que el modo de trabajo ya está definido y contamos con en el desarrollo de software para mejorar la calidad de vida de las personas
